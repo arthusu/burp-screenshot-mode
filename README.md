@@ -1,7 +1,5 @@
 # Burp Screenshot Mode
 
-Burp Suite (Montoya API) port of the Caido
-[screenshot-mode](https://github.com/caido-community/screenshot-mode) plugin.
 
 Adds a **Screenshot Mode** entry to the right-click menu in Repeater (and
 anywhere Burp shows an HTTP request: Proxy history, HTTP history, etc.).
